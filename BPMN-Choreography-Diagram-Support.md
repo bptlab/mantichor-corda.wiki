@@ -1,6 +1,6 @@
 The Corda Adapter supports multiple BPMN Choreography Diagram Elements:
 
-1. [Start/End Event](#start-end-event)
+1. [Start and End Event](#start-and-end-event)
 2. [Task](#task)
 3. [Parallel Gateway](#parallel-gateway)
 4. [Exclusive Gateway](#exclusive-gateway)
@@ -13,7 +13,7 @@ To know what the current execution state of the BPMN Choreography Diagram is, th
 
 ***
 
-### Start/End Event
+### Start and End Event
 The start event in Corda is represented by the init task. It invokes the instantiation of a Corda contract and defines the corresponding participants. It is encoded by the number 0.
 The end event is not specially handled by the system. When the task before this event is executed the system consideres the end event reached. 
 
