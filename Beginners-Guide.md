@@ -1,0 +1,5 @@
+The former Bitcoin Core Developer Mike Hearn was the Lead Developer of Corda, which uses as key property the _"Need-To-Know-Principle"_. Corda has neither blocks nor a global ledger. Therefore, Corda is more a Blockchain-inspired Distributed Ledger. None of the participants knows all the facts. Facts result from rules defined in smart contracts and chain of transactions. Corda uses _notary services_ to prevent _Double-spending_. Each contract is supervised by a notary service.
+
+If you are a total beginner to Corda, you should read the Corda introduction [here](https://docs.corda.net/hello-world-introduction.html)!
+
+The repository implements the Corda Adapter for Mantichor, a project to execute Process Choreographies on the Blockchain. Mantichor consists of three components: frontend, blockchain adapter(s) and share server. You can read more about it [here](https://github.com/bptlab/mantichor-frontend/wiki/Architecture).
