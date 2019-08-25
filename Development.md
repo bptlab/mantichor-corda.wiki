@@ -4,7 +4,7 @@
 * **Gradle 4.10** - the gradlew script in the project will download it for you.
 
 ### IntelliJ Settings
-1. Open IntelliJ
+1. Open IntelliJ.
 2. Open the folder `bpmnParser\src\` as project in IntelliJ.
 3. Make sure that the folder `src\` is marked as *Sources Root*.
 4. Click `File`, then `Project Structure`. Under `Project SDK:`, set the project SDK by clicking `New...`, clicking `JDK`, and navigating to `C:\Program Files\Java\jdk1.8.0_XXX` on Windows or `Library/Java/JavaVirtualMachines/jdk1.8.XXX` on MacOSX (where XXX is the latest minor version number). Click `Apply` followed by `OK`.
@@ -16,8 +16,8 @@
 
 ### Build the project
 For developing the bpmn parser:
-1. Inside of the main() function of the XmlReader.kt you have to set the path to the testing bpmn. The default value is choreo.bpmn as this is used by the adapter server
-2. Run the `XmlReader.kt`, which will generate a CorDapp project for the BPMN under `mantichor-corda\cordapp__XXX\` (XXX = id of the BPMN)
+1. Inside of the main() function of the XmlReader.kt you have to set the path to the testing bpmn. The default value is choreo.bpmn as this is used by the adapter server.
+2. Run the `XmlReader.kt`, which will generate a CorDapp project for the BPMN under `mantichor-corda\cordapp__XXX\` (XXX = id of the BPMN).
 3. Open a terminal window in the `cordapp_XXX` directory. 
 ```diff
 ! For Windows: The project is build for the Unix platform. 
