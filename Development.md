@@ -5,14 +5,9 @@
 
 ### IntelliJ Settings
 1. Open IntelliJ.
-2. Open the folder `bpmnParser\src\` as project in IntelliJ.
+2. Open the folder `bpmnParser\` as project in IntelliJ.
 3. Make sure that the folder `src\` is marked as *Sources Root*.
 4. Click `File`, then `Project Structure`. Under `Project SDK:`, set the project SDK by clicking `New...`, clicking `JDK`, and navigating to `C:\Program Files\Java\jdk1.8.0_XXX` on Windows or `Library/Java/JavaVirtualMachines/jdk1.8.XXX` on MacOSX (where XXX is the latest minor version number). Click `Apply` followed by `OK`.
-5. Again under `File` then `Project Structure`, select `Modules`. Click `+`, then `Import Module`, then select the `cordapp-template` folder and click `Open`. Choose to `Import module from external model`, select `Gradle`, click `Next` then `Finish` (leaving the defaults) and `OK`.
-```diff 
-! Gradle will now download all the project dependencies and perform some indexing. 
-! This usually takes a minute or so.
-```
 
 ### Build the project
 For developing the bpmn parser:
@@ -39,7 +34,7 @@ For developing the bpmn parser:
     **Unix/Mac OSX:** ./gradlew run**participantID**Server  
     **Windows:** gradlew.bat run**participantID**Server  
 ```diff
-+ Under `mantichor-corda\bpmnParser\src\` you will find the file `deployServer.txt`, 
++ Under `mantichor-corda\bpmnParser\` you will find the file `deployServer.txt`, 
 + which the `XmlReader.kt` has also generated. There you have a list of the participants.
 ```
 
